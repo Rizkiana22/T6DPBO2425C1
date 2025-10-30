@@ -5,20 +5,17 @@ Saya **Muhammad Rizkiana Pratama** dengan **NIM 2404421** mengerjakan **Tugas Pr
 Untuk keberkahan-Nya, saya tidak akan melakukan kecurangan seperti yang telah dispesifikasikan.  
 **Aamiin.**
 
----
 
 ## 🐥 Deskripsi Singkat
 
 Game **Flappy Bird** ini dibangun menggunakan konsep **Object-Oriented Programming (OOP)** dengan prinsip **modular design**.  
 Setiap bagian program — seperti logika permainan, tampilan, dan entitas — memiliki fungsi yang spesifik, mudah dikembangkan, dan terorganisir dengan baik.
 
----
 
 ## ⚙️ Desain Program (Konsep OOP)
 
 Program ini menerapkan prinsip **OOP** dengan pembagian kelas yang jelas sesuai tanggung jawabnya.
 
----
 
 ### 🟩 App.java
 **Peran:** Entry point utama aplikasi.  
@@ -29,7 +26,6 @@ Program ini menerapkan prinsip **OOP** dengan pembagian kelas yang jelas sesuai 
 - Mengatur ukuran dan pengaturan frame (360x640).
 - Menangani pergantian dari `Menu` ke gameplay (`Logic + View`).
 
----
 
 ### 🟦 Menu.java
 **Peran:** Menampilkan menu utama game.  
@@ -42,7 +38,6 @@ Program ini menerapkan prinsip **OOP** dengan pembagian kelas yang jelas sesuai 
 - Mengatur event handler tombol menggunakan `ActionListener`.
 - Menginisialisasi kembali game (`Logic`) saat tombol Start ditekan.
 
----
 
 ### 🟨 Logic.java
 **Peran:** Mengatur seluruh **logika permainan**.  
@@ -58,7 +53,6 @@ Program ini menerapkan prinsip **OOP** dengan pembagian kelas yang jelas sesuai 
 - Mengecek tabrakan antara `Player` dan `Pipe`.
 - Menyimpan skor dan status game (berjalan, mulai, game over).
 
----
 
 ### 🟥 View.java
 **Peran:** Panel tampilan game (bagian yang digambar ke layar).  
@@ -72,7 +66,6 @@ Program ini menerapkan prinsip **OOP** dengan pembagian kelas yang jelas sesuai 
 - Mengatur posisi label skor agar selalu di tengah panel.
 - Menggunakan font khusus dari `FontLoader`.
 
----
 
 ### 🟪 Player.java
 **Peran:** Representasi karakter burung (entitas utama).  
@@ -85,7 +78,6 @@ Program ini menerapkan prinsip **OOP** dengan pembagian kelas yang jelas sesuai 
   - `jump()` → mengubah kecepatan vertikal saat menekan SPACE.
   - `update()` → memperbarui posisi berdasarkan gravitasi.
 
----
 
 ### 🟫 Pipe.java
 **Peran:** Representasi objek pipa (halangan).  
@@ -99,7 +91,6 @@ Program ini menerapkan prinsip **OOP** dengan pembagian kelas yang jelas sesuai 
   - `update()` → menggeser posisi pipa.
   - `getBounds()` → memberikan area tabrakan (`Rectangle`).
 
----
 
 ### ⚪ FontLoader.java
 **Peran:** Memuat font khusus Flappy Bird agar tampilan lebih menarik.  
@@ -109,7 +100,6 @@ Program ini menerapkan prinsip **OOP** dengan pembagian kelas yang jelas sesuai 
 - Mengembalikan objek `Font` agar bisa digunakan di label dan teks.
 - Menyediakan fallback ke font standar (misal: Arial) jika font gagal dimuat.
 
----
 
 ## 🔄 Penjelasan Alur Program
 
@@ -117,7 +107,6 @@ Program ini menerapkan prinsip **OOP** dengan pembagian kelas yang jelas sesuai 
 - Membuat jendela utama (`JFrame`) berukuran 360x640.
 - Menampilkan panel awal `Menu`.
 
----
 
 ### 🟡 2. Menu Utama (`Menu.java`)
 - Menampilkan background dan font kustom (`FlappyBirdy.ttf`).
@@ -130,7 +119,6 @@ Program ini menerapkan prinsip **OOP** dengan pembagian kelas yang jelas sesuai 
   - Membuat instance `Logic` dan `View`.
   - Menampilkan panel gameplay.
 
----
 
 ### 🔵 3. Logika Game (`Logic.java`)
 Menangani seluruh mekanisme permainan:
@@ -146,7 +134,6 @@ Menangani seluruh mekanisme permainan:
   - Burung jatuh ke bawah layar.
 - Timer (`gameloop`) berjalan dengan interval 60 FPS (sekitar 16 ms per frame) untuk memperbarui posisi dan menggambar ulang tampilan.
 
----
 
 ### 🟣 4. Tampilan Game (`View.java`)
 Menangani visualisasi gameplay:
@@ -157,14 +144,12 @@ Menangani visualisasi gameplay:
   - “GAME OVER” setelah kalah.
 - Label skor menggunakan font `FlappyBirdy.ttf`.
 
----
 
 ### 🔴 5. Reset & Menu
 Setelah game over, pemain dapat:
 - Tekan **R** → Restart game dari awal.
 - Tekan **M** → Kembali ke menu utama.
 
----
 
 ## 📸 Dokumentasi
 
