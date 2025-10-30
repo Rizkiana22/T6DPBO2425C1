@@ -1,4 +1,4 @@
-# 🕹️ TP4DPBO2425C1 – Flappy Bird Java
+# 🕹️ TP6DPBO2425C1 – Flappy Bird Java
 
 ## 🧾 Janji
 Saya **Muhammad Rizkiana Pratama** dengan **NIM 2404421** mengerjakan **Tugas Praktikum 6** dalam mata kuliah **Desain dan Pemrograman Berorientasi Objek (DPBO)**.  
@@ -167,5 +167,7 @@ Setelah game over, pemain dapat:
 ---
 
 ## 📸 Dokumentasi
+
+https://github.com/user-attachments/assets/d6a8d804-683c-4a1f-81e8-34b5efe9defe
 
 
